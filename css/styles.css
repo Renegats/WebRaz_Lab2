@@ -434,11 +434,6 @@ p {
 }
 
 
-
-
-
-
-
 .begin{
   box-sizing: border-box;
   width: 1170px;
@@ -496,10 +491,18 @@ p {
 .begin .begin_colon .begin__right .button{
   width: 189.14px;
   height: 59.4px;
-  left: 1078.74px;
-  top: 3235.41px;
   background: #000000;
   border-radius: 40px;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease-out;
+}
+
+.begin .begin_colon .begin__right .button:hover {
+  background-color: #FFFFFF;
 }
 
 .begin .begin_colon .begin__right .button .text{
@@ -509,7 +512,11 @@ p {
   font-size: 18px;
   line-height: 30px;
   color: #FFFFFF;
-  padding: 1rem 3rem 0rem 4rem;
+  transition: all 0.3s ease-out;
+}
+
+.begin .begin_colon .begin__right .button:hover .text {
+  color: #000000;
 }
 
 
